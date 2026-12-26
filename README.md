@@ -82,11 +82,11 @@ constant time) and rejects a timestamp more than five minutes from now
 
 ## Tests
 
-The tests start the shared stand-in API, `../testserver/server.py`, so they
+Run these commands from the repository root. The tests start the stand-in
+API, `testserver/server.py`, so they
 need `python3` on the path and the whole repository checked out.
 
 ```sh
-cd go
 go test ./...
 gofmt -l . && go vet ./...
 ```
